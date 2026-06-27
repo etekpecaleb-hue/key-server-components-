@@ -1,0 +1,22 @@
+Python and Cloudflared ssh hosting 
+
+content Created by Etekpe Caleb
+
+
+bash
+apt install Python 
+apt install Cloudflare.Cloudflared
+windows 
+winget install Python
+winget install Cloudflare.Cloudflared 
+
+termux-bash
+pkg install Python
+pkg install Cloudflare.Cloudflared
+
+Next :
+python3 -m http.server 8000
+
+
+cloudflared -tunnel --url http://localhost:8000
+cloudflared tunnel --url http://localhost:8000 --http-header "Host: localhost:8000"

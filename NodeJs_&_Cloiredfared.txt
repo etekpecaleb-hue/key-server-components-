@@ -1,0 +1,8 @@
+npm install
+npm run dev
+npx vite 
+
+cloudflared tunnel --url http://localhost:3000 --http-header "Host: localhost:3000"
+
+npm run dev -- --host
+npx vite --host
